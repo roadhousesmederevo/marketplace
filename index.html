@@ -184,4 +184,6 @@ const oldProfile=renderProfile;renderProfile=function(){oldProfile();let b=$('pr
 document.addEventListener('click',()=>{persist();setTimeout(persist,1000)});window.addEventListener('pagehide',persist);
 renderProducts();renderProfile();renderCart();
 </script>
-</body></html>
+<script>
+const revenuePanel=document.createElement('div');revenuePanel.className='sidebox';revenuePanel.innerHTML='<h2>MARKETPLACE za prodavce</h2><p>Planirane premium opcije — testni prikaz, bez naplate.</p><p>Isticanje oglasa · 1 €</p><p>Promocija na 7 dana · 3 €</p><p>Premium profil · 5 € mesečno</p><p>Planirana provizija · 3% uspešne prodaje</p><div class="notice">Opcije još nisu dostupne za kupovinu. Nema pretplate niti naplate.</div>';document.getElementById('page-profile').append(revenuePanel);
+</script></body></html>
